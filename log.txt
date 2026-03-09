@@ -1,0 +1,3340 @@
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (intv;(Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))))
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (intv;(Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))))
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    (intv;v=2)
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    (intv;v=2)
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    v=2
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    v=2
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    v=2
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    v=2
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    v=2
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    v=2
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    v=2
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+    v=2
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 6
+ExeStack:
+SymTable:
+    v --> 2
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (intv;(Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))))
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (intv;(Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))))
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (intv;(Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))))
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (intv;(Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))))
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+    intv
+SymTable:
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (Ref(int)a;(v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))))
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+    Ref(int)a
+SymTable:
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (v=10;((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+    v=10
+SymTable:
+    a --> Ref(0, int)
+    v --> 0
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    ((a,22);(((a,30);(v=32;(print(v);print(a))));(print(v);print(a))))
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+    (a,22)
+SymTable:
+    a --> Ref(0, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (((a,30);(v=32;(print(v);print(a))));(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    ((a,30);(v=32;(print(v);print(a))))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+    (a,30)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+File Table:
+Heap:
+    1 -> 22
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (v=32;(print(v);print(a)))
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 1
+ExeStack:
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+    v=32
+SymTable:
+    a --> Ref(1, int)
+    v --> 10
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    (print(v);print(a))
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+    print(v)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+    print(a)
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
+--------------------------------------------------
+Program ID: 2
+ExeStack:
+SymTable:
+    a --> Ref(1, int)
+    v --> 32
+Output List:
+    10
+    30
+    32
+    30
+File Table:
+Heap:
+    1 -> 30
+--------------------------------------------------
+
